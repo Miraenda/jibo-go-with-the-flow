@@ -1,0 +1,14 @@
+{
+  "config": {
+    "standalone": true
+  },
+  "jibo": {
+    "display-name": "go-with-the-flow",
+    "main": "index.html",
+    "prompt": "Go with the Flow",
+    "type": "asset-pack"
+  },
+  "main": "index.js",
+  "name": "@be/go-with-the-flow",
+  "version": "1.2.2"
+}
